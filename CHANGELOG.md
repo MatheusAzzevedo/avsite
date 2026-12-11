@@ -8,7 +8,7 @@
 - `api/public/roteiros/vendor/` [React 18.3.1, ReactDOM 18.3.1 e Babel 7.29.0 servidos pelo próprio site via `window.__resources`, no lugar do unpkg; hashes SRI conferidos]
 
 ### Arquivos Modificados
-- `api/src/server.ts` [Static de `/roteiros` com `dotfiles: 'allow'`; `/nossos-roteiros` → 301 `/roteiros/`; CSP: `https://*.wikimedia.org` em img-src]
+- `api/src/server.ts` [Static de `/roteiros` com `dotfiles: 'allow'`; `/nossos-roteiros` → 301 `/roteiros/`; CSP sem origens novas: as 15 fotos da Wikimedia foram baixadas e servidas pelo R2 como `roteiros/wiki-*.webp`]
 - `api/public/*.html`, `api/public/includes/footer.html` [Links "Nossos Roteiros" do Heyzine para `/roteiros/`, sem abrir nova aba]
 
 ### Arquivos Removidos

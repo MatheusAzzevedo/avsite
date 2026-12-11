@@ -6,11 +6,11 @@ Sistema de site e administração para Avorar Turismo com backend em Node.js/Exp
 
 ### Última atualização (2026-12-11) - feat: páginas de roteiros no lugar do catálogo Heyzine (teste)
 - **api/public/roteiros/** [Novo: página principal dos roteiros (`index.html`) e 11 páginas de detalhe, exportadas do Claude Design sem alteração de texto ou estilo, com o runtime delas (`support.js`, `_ds/`, `lightbox.js`, `image-slot.js`, `.image-slots.state.json`) e cópias locais de React, ReactDOM e Babel em `vendor/` (mesmos arquivos do unpkg, conferidos pelo hash SRI), para não depender do unpkg nem de bloqueador do navegador]
-- **api/src/server.ts** [`/roteiros` servido com arquivos ocultos liberados; `/nossos-roteiros` redireciona para `/roteiros/`; CSP libera `*.wikimedia.org` (fotos)]
+- **api/src/server.ts** [`/roteiros` servido com arquivos ocultos liberados; `/nossos-roteiros` redireciona para `/roteiros/`; fotos que vinham da Wikimedia também passaram para o R2, sem liberação extra na CSP]
 - **api/public/*.html, includes/footer.html** [Links "Nossos Roteiros" apontam para `/roteiros/` na mesma aba]
 - **api/public/nossos-roteiros.html** [Removido]
 
-Resumo: O catálogo em flipbook do Heyzine dá lugar às páginas de roteiros desenhadas pelo cliente. As páginas foram copiadas como estão; a única adição é o botão "Todos os roteiros" no canto superior esquerdo de cada roteiro, compacto e acima da logo. As fotos foram convertidas para WebP (97 MB para 19,5 MB, até 2000 px de largura) e estão no R2 em `roteiros/`, hoje no bucket de teste: para produção, copiar a pasta para o bucket do cliente e trocar o endereço nos HTML.
+Resumo: O catálogo em flipbook do Heyzine dá lugar às páginas de roteiros desenhadas pelo cliente. As páginas foram copiadas como estão; a única adição é o botão "Todos os roteiros" no canto superior esquerdo de cada roteiro, compacto e acima da logo. As fotos foram convertidas para WebP (97 MB para 19,5 MB, até 2000 px de largura), incluindo 15 fotos que o design puxava direto da Wikimedia (City Tour BH, Petrópolis e Diamantina) e que quebravam por bloqueio de hotlink, e estão no R2 em `roteiros/`, hoje no bucket de teste: para produção, copiar a pasta para o bucket do cliente e trocar o endereço nos HTML.
 
 ### Atualização anterior (2026-11-20) - feat: página da excursão convencional mostra todas as fotos
 - **api/public/js/portfolio-single.js** [Miniaturas sem o corte em 4]
