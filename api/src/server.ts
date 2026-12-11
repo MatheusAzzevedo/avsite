@@ -171,6 +171,8 @@ app.use('/images', express.static(path.join(__dirname, '../public/images')));
 app.use('/fonts', express.static(path.join(__dirname, '../public/fonts')));
 app.use('/admin', express.static(path.join(__dirname, '../public/admin')));
 app.use('/cliente', express.static(path.join(__dirname, '../public/cliente')));
+// Roteiros (export do Claude Design): o City Tour BH lê as fotos do arquivo oculto .image-slots.state.json
+app.use('/roteiros', express.static(path.join(__dirname, '../public/roteiros'), { dotfiles: 'allow' }));
 app.use(express.static(path.join(__dirname, '../public')));
 
 // Middleware de logging detalhado para API (após middlewares de parser)
@@ -190,8 +192,7 @@ const siteRoutes: Record<string, string> = {
   '/sobre-nos': 'about.html',
   '/blog': 'blog.html',
   '/contato': 'contact.html',
-  '/excursoes': 'portfolio.html',
-  '/nossos-roteiros': 'nossos-roteiros.html'
+  '/excursoes': 'portfolio.html'
 };
 
 /** Serve uma página do site por path amigável */
@@ -218,7 +219,7 @@ app.get('/sobre-nos', (_req: Request, res: Response) => serveSitePage('/sobre-no
 app.get('/blog', (_req: Request, res: Response) => serveSitePage('/blog', res));
 app.get('/contato', (_req: Request, res: Response) => serveSitePage('/contato', res));
 app.get('/excursoes', (_req: Request, res: Response) => serveSitePage('/excursoes', res));
-app.get('/nossos-roteiros', (_req: Request, res: Response) => serveSitePage('/nossos-roteiros', res));
+app.get('/nossos-roteiros', (_req: Request, res: Response) => res.redirect(301, '/roteiros/'));
 
 // Redirect: URLs antigas (.html) → URLs amigáveis
 app.get('/index-10.html', (_req: Request, res: Response) => res.redirect(301, '/inicio'));
