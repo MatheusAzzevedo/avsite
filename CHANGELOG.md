@@ -5,9 +5,10 @@
 ### Arquivos Criados
 - `api/public/roteiros/index.html` e 11 páginas `*.dc.html` [Export do Claude Design copiado sem alteração; fotos apontando para o R2 em `roteiros/*.webp`; botão "Todos os roteiros" no topo de cada roteiro]
 - `api/public/roteiros/support.js`, `_ds/`, `lightbox.js`, `image-slot.js`, `.image-slots.state.json` [Runtime das páginas]
+- `api/public/roteiros/vendor/` [React 18.3.1, ReactDOM 18.3.1 e Babel 7.29.0 servidos pelo próprio site via `window.__resources`, no lugar do unpkg; hashes SRI conferidos]
 
 ### Arquivos Modificados
-- `api/src/server.ts` [Static de `/roteiros` com `dotfiles: 'allow'`; `/nossos-roteiros` → 301 `/roteiros/`; CSP: `https://unpkg.com` em script-src e `https://*.wikimedia.org` em img-src]
+- `api/src/server.ts` [Static de `/roteiros` com `dotfiles: 'allow'`; `/nossos-roteiros` → 301 `/roteiros/`; CSP: `https://*.wikimedia.org` em img-src]
 - `api/public/*.html`, `api/public/includes/footer.html` [Links "Nossos Roteiros" do Heyzine para `/roteiros/`, sem abrir nova aba]
 
 ### Arquivos Removidos

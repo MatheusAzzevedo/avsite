@@ -100,7 +100,7 @@ app.use(helmet({
       ...defaultDirectives,
       "frame-src": ["'self'", "https://heyzine.com", "https://*.heyzine.com", "https://www.youtube.com", "https://www.youtube-nocookie.com", "https://sandbox.clicksign.com", "https://app.clicksign.com"],
       "child-src": ["'self'", "https://heyzine.com", "https://*.heyzine.com", "https://www.youtube.com", "https://www.youtube-nocookie.com", "https://sandbox.clicksign.com", "https://app.clicksign.com"],
-      "script-src": ["'self'", "'unsafe-inline'", "'unsafe-eval'", "https://www.googletagmanager.com", "https://*.googletagmanager.com", "https://www.google-analytics.com", "https://ssl.google-analytics.com", "https://cdnjs.cloudflare.com", "https://cdn-public-library.clicksign.com", "https://unpkg.com"],
+      "script-src": ["'self'", "'unsafe-inline'", "'unsafe-eval'", "https://www.googletagmanager.com", "https://*.googletagmanager.com", "https://www.google-analytics.com", "https://ssl.google-analytics.com", "https://cdnjs.cloudflare.com", "https://cdn-public-library.clicksign.com"],
       "script-src-attr": ["'unsafe-inline'"],
       "connect-src": ["'self'", "https://www.google-analytics.com", "https://*.google-analytics.com", "https://*.analytics.google.com", "https://*.googletagmanager.com", "https://*.g.doubleclick.net", "https://avoarturismo.com.br", "http://localhost:3001", "http://localhost:3000"],
       "img-src": ["'self'", "data:", "blob:", ...origensR2(), "https://*.wikimedia.org", "https://www.googletagmanager.com", "https://www.google-analytics.com", "https://*.google-analytics.com", "https://*.analytics.google.com", "https://*.googletagmanager.com", "https://*.g.doubleclick.net", "https://*.google.com", "https://*.google.com.br"],

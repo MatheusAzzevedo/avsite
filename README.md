@@ -5,8 +5,8 @@ Sistema de site e administração para Avorar Turismo com backend em Node.js/Exp
 ## Arquivos Modificados [Resumo das Atualizações]
 
 ### Última atualização (2026-12-11) - feat: páginas de roteiros no lugar do catálogo Heyzine (teste)
-- **api/public/roteiros/** [Novo: página principal dos roteiros (`index.html`) e 11 páginas de detalhe, exportadas do Claude Design sem alteração de texto ou estilo, com o runtime delas (`support.js`, `_ds/`, `lightbox.js`, `image-slot.js`, `.image-slots.state.json`)]
-- **api/src/server.ts** [`/roteiros` servido com arquivos ocultos liberados; `/nossos-roteiros` redireciona para `/roteiros/`; CSP libera `unpkg.com` (React/Babel do runtime) e `*.wikimedia.org` (fotos)]
+- **api/public/roteiros/** [Novo: página principal dos roteiros (`index.html`) e 11 páginas de detalhe, exportadas do Claude Design sem alteração de texto ou estilo, com o runtime delas (`support.js`, `_ds/`, `lightbox.js`, `image-slot.js`, `.image-slots.state.json`) e cópias locais de React, ReactDOM e Babel em `vendor/` (mesmos arquivos do unpkg, conferidos pelo hash SRI), para não depender do unpkg nem de bloqueador do navegador]
+- **api/src/server.ts** [`/roteiros` servido com arquivos ocultos liberados; `/nossos-roteiros` redireciona para `/roteiros/`; CSP libera `*.wikimedia.org` (fotos)]
 - **api/public/*.html, includes/footer.html** [Links "Nossos Roteiros" apontam para `/roteiros/` na mesma aba]
 - **api/public/nossos-roteiros.html** [Removido]
 
