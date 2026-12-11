@@ -10,7 +10,7 @@ Sistema de site e administração para Avorar Turismo com backend em Node.js/Exp
 - **api/public/*.html, includes/footer.html** [Links "Nossos Roteiros" apontam para `/roteiros/` na mesma aba]
 - **api/public/nossos-roteiros.html** [Removido]
 
-Resumo: O catálogo em flipbook do Heyzine dá lugar às páginas de roteiros desenhadas pelo cliente. As páginas foram copiadas como estão; a única adição é o botão "Todos os roteiros" no topo de cada roteiro. As fotos foram convertidas para WebP (97 MB para 19,5 MB, até 2000 px de largura) e estão no R2 em `roteiros/`, hoje no bucket de teste: para produção, copiar a pasta para o bucket do cliente e trocar o endereço nos HTML.
+Resumo: O catálogo em flipbook do Heyzine dá lugar às páginas de roteiros desenhadas pelo cliente. As páginas foram copiadas como estão; a única adição é uma faixa fina no topo de cada roteiro com o botão "Todos os roteiros" à esquerda (a página desce cerca de 56 px para o botão não cobrir a logo). As fotos foram convertidas para WebP (97 MB para 19,5 MB, até 2000 px de largura) e estão no R2 em `roteiros/`, hoje no bucket de teste: para produção, copiar a pasta para o bucket do cliente e trocar o endereço nos HTML.
 
 ### Atualização anterior (2026-11-20) - feat: página da excursão convencional mostra todas as fotos
 - **api/public/js/portfolio-single.js** [Miniaturas sem o corte em 4]

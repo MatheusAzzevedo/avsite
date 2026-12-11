@@ -3,7 +3,7 @@
 ## 2026-12-11 - feat: páginas de roteiros no lugar do catálogo Heyzine (teste)
 
 ### Arquivos Criados
-- `api/public/roteiros/index.html` e 11 páginas `*.dc.html` [Export do Claude Design copiado sem alteração; fotos apontando para o R2 em `roteiros/*.webp`; botão "Todos os roteiros" no topo de cada roteiro]
+- `api/public/roteiros/index.html` e 11 páginas `*.dc.html` [Export do Claude Design copiado sem alteração; fotos apontando para o R2 em `roteiros/*.webp`; faixa no topo de cada roteiro com o botão "Todos os roteiros" à esquerda, sem sobrepor a logo]
 - `api/public/roteiros/support.js`, `_ds/`, `lightbox.js`, `image-slot.js`, `.image-slots.state.json` [Runtime das páginas]
 - `api/public/roteiros/vendor/` [React 18.3.1, ReactDOM 18.3.1 e Babel 7.29.0 servidos pelo próprio site via `window.__resources`, no lugar do unpkg; hashes SRI conferidos]
 
