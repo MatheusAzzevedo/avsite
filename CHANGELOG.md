@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-12 - feat: logo das páginas de roteiros leva para a home
+
+### Arquivos Modificados
+- `api/public/roteiros/index.html` e os 11 `*.dc.html` [Logo dentro de `<a href="/" style="display:contents">`, com `aria-label`; posição e tamanho da logo inalterados]
+
 ## 2026-12-11 - feat: páginas de roteiros no lugar do catálogo Heyzine (teste)
 
 ### Arquivos Criados
