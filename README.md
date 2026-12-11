@@ -4,7 +4,15 @@ Sistema de site e administração para Avorar Turismo com backend em Node.js/Exp
 
 ## Arquivos Modificados [Resumo das Atualizações]
 
-### Última atualização (2026-11-20) - feat: página da excursão convencional mostra todas as fotos
+### Última atualização (2026-12-11) - feat: páginas de roteiros no lugar do catálogo Heyzine (teste)
+- **api/public/roteiros/** [Novo: página principal dos roteiros (`index.html`) e 11 páginas de detalhe, exportadas do Claude Design sem alteração de texto ou estilo, com o runtime delas (`support.js`, `_ds/`, `lightbox.js`, `image-slot.js`, `.image-slots.state.json`)]
+- **api/src/server.ts** [`/roteiros` servido com arquivos ocultos liberados; `/nossos-roteiros` redireciona para `/roteiros/`; CSP libera `unpkg.com` (React/Babel do runtime) e `*.wikimedia.org` (fotos)]
+- **api/public/*.html, includes/footer.html** [Links "Nossos Roteiros" apontam para `/roteiros/` na mesma aba]
+- **api/public/nossos-roteiros.html** [Removido]
+
+Resumo: O catálogo em flipbook do Heyzine dá lugar às páginas de roteiros desenhadas pelo cliente. As páginas foram copiadas como estão; a única adição é o botão "Todos os roteiros" no topo de cada roteiro. As fotos foram convertidas para WebP (97 MB para 19,5 MB, até 2000 px de largura) e estão no R2 em `roteiros/`, hoje no bucket de teste: para produção, copiar a pasta para o bucket do cliente e trocar o endereço nos HTML.
+
+### Atualização anterior (2026-11-20) - feat: página da excursão convencional mostra todas as fotos
 - **api/public/js/portfolio-single.js** [Miniaturas sem o corte em 4]
 
 Resumo: A página só mostrava 4 miniaturas, contando capa e imagem principal, e por isso só as 2 primeiras fotos da galeria apareciam. Agora aparecem todas; a gestão limita a galeria a 5 fotos (até 7 miniaturas com capa e principal).

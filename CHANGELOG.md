@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-11 - feat: páginas de roteiros no lugar do catálogo Heyzine (teste)
+
+### Arquivos Criados
+- `api/public/roteiros/index.html` e 11 páginas `*.dc.html` [Export do Claude Design copiado sem alteração; fotos apontando para o R2 em `roteiros/*.webp`; botão "Todos os roteiros" no topo de cada roteiro]
+- `api/public/roteiros/support.js`, `_ds/`, `lightbox.js`, `image-slot.js`, `.image-slots.state.json` [Runtime das páginas]
+
+### Arquivos Modificados
+- `api/src/server.ts` [Static de `/roteiros` com `dotfiles: 'allow'`; `/nossos-roteiros` → 301 `/roteiros/`; CSP: `https://unpkg.com` em script-src e `https://*.wikimedia.org` em img-src]
+- `api/public/*.html`, `api/public/includes/footer.html` [Links "Nossos Roteiros" do Heyzine para `/roteiros/`, sem abrir nova aba]
+
+### Arquivos Removidos
+- `api/public/nossos-roteiros.html` [Página que embutia o flipbook do Heyzine]
+
 ## 2026-11-20 - feat: página da excursão convencional mostra todas as fotos
 
 ### Arquivos Modificados
