@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-16 - feat: textos do City Tour BH revisados pelo cliente
+
+### Arquivos Modificados
+- `api/public/roteiros/City Tour BH Web.dc.html` ["2 monitores por ônibus" → "Guia e Recreador Avoar Turismo" no resumo; "2 monitores por ônibus e equipe Avoar" → "Monitor e equipe Avoar" no incluso; formato inicial `integral` → `meio`]
+
 ## 2026-12-12 - feat: logo das páginas de roteiros leva para a home
 
 ### Arquivos Modificados
