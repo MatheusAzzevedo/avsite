@@ -80,7 +80,7 @@ a:hover{color:#741f3e}
     <div style="display:flex;gap:10px;flex-wrap:wrap">
       <span style="background:var(--ink);color:var(--white);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px">{{ summaryHours }}</span>
       <span style="background:var(--white);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px">{{ summaryStops }}</span>
-      <span style="background:var(--white);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px">2 monitores por ônibus</span>
+      <span style="background:var(--white);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px">Guia e Recreador Avoar Turismo</span>
       <sc-if value="{{ hasLunch }}" hint-placeholder-val="{{ true }}"><span style="background:var(--white);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px">Almoço incluso</span></sc-if>
     </div>
 
@@ -175,7 +175,7 @@ a:hover{color:#741f3e}
   </section>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;defaultMode&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;integral&quot;,&quot;meio&quot;],&quot;default&quot;:&quot;integral&quot;,&quot;tsType&quot;:&quot;'integral'|'meio'&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;defaultMode&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;integral&quot;,&quot;meio&quot;],&quot;default&quot;:&quot;meio&quot;,&quot;tsType&quot;:&quot;'integral'|'meio'&quot;}}">
 const pad = n => String(n).padStart(2, '0');
 const at = (base, shift) => { const [h, m] = base.split(':').map(Number); const t = h * 60 + m + shift; return pad(Math.floor(t / 60)) + ':' + pad(t % 60); };
 
@@ -213,7 +213,7 @@ const ROUTES = {
   ],
 };
 const INCLUDED = {
-  common: ['Ônibus com ar-condicionado e microfone', 'Guia de Turismo credenciado pelo CADASTUR', '2 monitores por ônibus e equipe Avoar', 'Lanche: bolinho, suco e barra de cereal', 'Água mineral e kit de primeiros socorros', 'Seguro assistencial viagem', 'Brindes exclusivos Avoar Turismo'],
+  common: ['Ônibus com ar-condicionado e microfone', 'Guia de Turismo credenciado pelo CADASTUR', 'Monitor e equipe Avoar', 'Lanche: bolinho, suco e barra de cereal', 'Água mineral e kit de primeiros socorros', 'Seguro assistencial viagem', 'Brindes exclusivos Avoar Turismo'],
   integral: ['Almoço em restaurante self-service, com bebida inclusa', 'Bilhetes do metrô no trecho Central → Santa Tereza'],
 };
 class Component extends DCLogic {
