@@ -4,7 +4,12 @@ Sistema de site e administração para Avorar Turismo com backend em Node.js/Exp
 
 ## Arquivos Modificados [Resumo das Atualizações]
 
-### Última atualização (2026-12-12) - feat: logo das páginas de roteiros leva para a home
+### Última atualização (2026-12-16) - feat: textos do City Tour BH revisados pelo cliente
+- **api/public/roteiros/City Tour BH Web.dc.html** [Etiqueta do resumo, item do incluso e formato inicial]
+
+Resumo: Aplicadas as alterações que o cliente fez no Claude Design. A etiqueta "2 monitores por ônibus" virou "Guia e Recreador Avoar Turismo", o item do incluso "2 monitores por ônibus e equipe Avoar" virou "Monitor e equipe Avoar" e a página passa a abrir no formato Meio período. As demais páginas não mudaram.
+
+### Atualização anterior (2026-12-12) - feat: logo das páginas de roteiros leva para a home
 - **api/public/roteiros/index.html e *.dc.html** [Logo envolvida em link para `/` com `display:contents`, sem alterar o layout]
 
 Resumo: Clicar na logo da Avoar, na página principal dos roteiros e em cada roteiro, leva para a home do site.
